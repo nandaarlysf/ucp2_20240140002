@@ -12,7 +12,8 @@ data class Katalog(
     @SerializedName("jenis") val jenis: String = "",
     @SerializedName("umur") val umur: String? = null,
     @SerializedName("berat") val berat: Double? = null,
-    @SerializedName("deskripsi") val deskripsi: String? = null
+    @SerializedName("deskripsi") val deskripsi: String? = null,
+    @SerializedName("gambarUrl") val gambarUrl: String? = null
 )
 
 data class KatalogRequest(
@@ -20,7 +21,8 @@ data class KatalogRequest(
     val jenis: String,
     val umur: String?,
     val berat: Double?,
-    val deskripsi: String?
+    val deskripsi: String?,
+    val gambarUrl: String? = null
 )
 
 data class ApiMessage(val message: String? = null)
